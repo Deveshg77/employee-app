@@ -1,0 +1,21 @@
+.container {
+  width: 400px;
+  margin: auto;
+  font-family: Arial;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  background: blue;
+  color: white;
+  border: none;
+}
+
+ul {
+  margin-top: 20px;
+}
